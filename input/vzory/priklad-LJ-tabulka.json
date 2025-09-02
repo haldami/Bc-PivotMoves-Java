@@ -1,0 +1,20 @@
+{ 
+    "TypeOfSimulation": "Pivot-ChainMoves",
+    "SimulationMatrixFileName": "AZ-Tanaka.csv",
+    "FASTAFileName": "all-AKs.fasta",
+    "BallDiameter": 5,
+    "NumberOfCycles": 40000,
+    "NumberOfSkippedCycles": 20000,
+    "EpsilonForNon-BondingPotential": 0.001,
+    "Temperature-Init": 500,
+    "Temperature-Final": 300,
+    "TypeOfNonBondingPotential": "table",
+    "NonBondingPotentialTableName": "LJPotential.csv",
+    "BendingPotentialTableName": "bendingPotential.csv",
+    "DihedralPotentialTableName": "dihedralPotential.csv",
+    "RotationRange": 0.5,
+    "LengthOfBond": 3.81,
+    "XYZFreq": 100,
+    "DATAFreq": 100,
+    "RenderTCL": false
+}
